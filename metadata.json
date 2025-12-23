@@ -1,0 +1,7 @@
+{
+  "name": "EcoScan Virtual Classifier",
+  "description": "An AI-powered waste classification tool helping users identify how to dispose of items correctly using Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
